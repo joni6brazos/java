@@ -1,5 +1,5 @@
 package com.salon.ejer29;
-
+//con comentarios es mas bonito
 import java.util.Scanner;
 
 public class Ejer29 {
